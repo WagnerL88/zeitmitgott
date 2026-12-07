@@ -38,12 +38,11 @@
     if (antes === 'yes') location.reload(); // Widerruf: neu laden ohne Pixel
   });
 
-  var foot = document.querySelector('footer');
-  if (foot) {
-    var a = document.createElement('a'); a.href = '#'; a.className = 'zmg-ck'; a.textContent = 'Cookie-Einstellungen';
-    a.addEventListener('click', function (ev) { ev.preventDefault(); box.classList.add('show'); });
-    foot.appendChild(a);
-  }
+  // Widerruf muss auf jeder Seite möglich sein: im Fußbereich, sonst am Seitenende
+  var foot = document.querySelector('footer') || document.querySelector('.foot') || document.body;
+  var a = document.createElement('a'); a.href = '#'; a.className = 'zmg-ck'; a.textContent = 'Cookie-Einstellungen';
+  a.addEventListener('click', function (ev) { ev.preventDefault(); box.classList.add('show'); });
+  foot.appendChild(a);
 
   // Welche Knöpfe geklickt werden (nur wenn das Pixel geladen ist, also mit Einwilligung)
   var TIPOS = [
