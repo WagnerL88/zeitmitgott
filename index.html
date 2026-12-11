@@ -188,6 +188,8 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-t
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.shelf h1 .w,.fade,.cover .fly{opacity:1;transform:none}.js .rv{opacity:1;transform:none}}
 .neu .neu-preis{color:#E8EAF2;margin:0 0 20px;font-size:1.05rem}.neu .neu-preis b{color:var(--gold3)}
 .neu-cover img{border-radius:6px;max-width:300px;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 80px rgba(226,179,87,.25)}
+.slot.big{width:clamp(210px,19vw,260px)}.slot.big .cover{margin-top:0}
+@media (max-width:980px){.slot.big{width:200px}}
 </style>
 </head>
 <body>
@@ -308,9 +310,9 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-t
 
   // Die fünf Bücher: Tippen hebt das Buch an und zeigt den Knopf darunter
   const buecher = [
-    {t:'Wenn du Gott deine Familie anvertraust', pain:'Wenn die Sorge um deine Familie dich wach hält.', prom:'Andachten und Gebete, um sie Gott anzuvertrauen.', img:'cover-familie', href:'https://zeitmitgott.com/familie/', tag:'Neu', tint:'#F5ECDD', glow:'rgba(255,190,100,.6)'},
     {t:'Ruhe für die müde Seele', pain:'Für Tage, an denen du nicht mehr kannst.', prom:'Wie Gott dich trägt, wenn deine Kraft zu Ende ist.', img:'cover-ruhe', href:'https://zeitmitgott.com/ruhe/v1/', tag:'Buch', tint:'#F7EEDC', glow:'rgba(255,196,110,.6)'},
     {t:'Festung der Seele', pain:'Wenn Angst und innere Kämpfe dich nicht loslassen.', prom:'Ein Glaube, der in stürmischen Zeiten standhält.', img:'cover-festung', href:'https://zeitmitgott.com/festung/v1/', tag:'Buch', tint:'#EEEDEA', glow:'rgba(217,180,90,.5)'},
+    {t:'Wenn du Gott deine Familie anvertraust', pain:'Wenn die Sorge um deine Familie dich wach hält.', prom:'Andachten und Gebete, um sie Gott anzuvertrauen.', img:'cover-familie', href:'https://zeitmitgott.com/familie/', tag:'Neu', big:true, tint:'#F5ECDD', glow:'rgba(255,190,100,.6)'},
     {t:'Wenn Gott wiederherstellt, was zerbrochen war', pain:'Wenn etwas zerbrochen ist, das dir einmal kostbar war.', prom:'Du bist ein Meisterwerk in den Händen Gottes, auch mit Rissen.', img:'cover-wenn', href:'https://zeitmitgott.com/wenn/v1/', tag:'Buch', tint:'#EAEFF6', glow:'rgba(120,150,200,.45)'},
     {t:'Der Gott, der bleibt', pain:'Wenn Menschen gehen, Kräfte schwinden und du allein zurückbleibst.', prom:'36 kurze Andachten in großer, gut lesbarer Schrift.', img:'cover-bleibt', href:'https://zeitmitgott.com/dergottderbleit/', tag:'Buch · Großdruck', tint:'#F6F0E4', glow:'rgba(240,200,140,.6)'},
   ];
@@ -331,11 +333,14 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-t
   };
   buecher.forEach((b, k) => {
     const slot = document.createElement('div');
-    slot.className = 'slot';
+    slot.className = b.big ? 'slot big' : 'slot';
     slot.innerHTML = `<button type="button" class="cover" aria-pressed="false" aria-label="Buch: ${b.t}" style="--fd:${.35 + k * .14}s;--bd:${k * -1.5}s"><span class="fly"><span class="bob"><img src="img/${b.img}.jpg" alt="Buchcover: ${b.t}" width="440" height="704"></span></span></button><a class="btn want" href="${b.href}" tabindex="-1">Ich will es kennenlernen</a>`;
     slot.querySelector('.cover').onclick = () => { waehle(k); slot.querySelector('.want').tabIndex = 0; };
     stage.appendChild(slot);
   });
+  // Handy: das neue Buch steht beim Laden in der Mitte
+  const gross = stage.querySelector('.big');
+  if (gross && stage.scrollWidth > stage.clientWidth) stage.scrollLeft = gross.offsetLeft - (stage.clientWidth - gross.offsetWidth) / 2;
   // Handy: nach dem Wischen wird das Buch in der Mitte gewählt
   let wisch, gewischt = false;
   stage.addEventListener('touchstart', () => { gewischt = true; }, {passive:true});
