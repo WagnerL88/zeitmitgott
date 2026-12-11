@@ -38,6 +38,17 @@
         {p: ['Öffne dein Herz, tauche mit Glauben in diese Seiten ein und erlaube dem Meisterarchitekten, dein Leben wieder aufzubauen.'], zitat: '„Deine Brüche sind kein Zeichen von Schwäche, sondern ein Zeugnis Seines Potenzials für eine noch größere Schönheit.“'},
       ],
     },
+    familie: {
+      titel: 'Wenn du Gott deine Familie anvertraust', url: 'https://zeitmitgott.com/familie/',
+      seiten: [
+        {kap: 'Vorwort', h: 'Bevor du beginnst', p: ['Es gibt ein Licht, das in vielen Häusern nachts brennt, obwohl niemand mehr liest.', 'Es ist das Licht einer Mutter, die nicht einschlafen kann. Einer Großmutter, die auf dem Handy nachsieht, ob die Nachricht angekommen ist. Eines Vaters, der im Dunkeln liegt und rechnet, wie lange die Fahrt bei diesem Wetter dauert.']},
+        {p: ['Das Licht brennt nicht, weil jemand etwas tun könnte. Es brennt, weil jemand liebt und nichts tun kann.', 'Vielleicht kennst du dieses Licht. Vielleicht brennt es bei dir seit Jahren.'], zitat: '„Dieses Buch ist für Menschen, die für ihre Familie wach liegen.“'},
+        {p: ['Ich schreibe es nicht, um dir zu sagen, dass alles gut wird. Das weiß ich nicht, und wer es dir verspricht, kennt deine Familie nicht. Ich schreibe es auch nicht, um dir das Sorgen auszureden. Sorge ist oft nichts anderes als Liebe, die keinen Ausweg findet.']},
+        {p: ['Ich schreibe es, weil die Bibel einen Ausweg kennt, der weder Gleichgültigkeit noch Kontrolle heißt. Er heißt: anvertrauen. Die Menschen, die du liebst, in Hände legen, die größer sind als deine. Nicht einmal, sondern immer wieder. Nicht mit leichtem Herzen, sondern oft mit zitternden Händen.']},
+        {kap: 'Einleitung', h: 'Sorge ist eine Form der Liebe', p: ['Niemand hat dir beigebracht, wie man aufhört, Mutter zu sein. Oder Vater. Oder Großmutter.', 'Die Sorge zieht nicht mit aus. Sie bleibt im Haus wie ein Möbelstück, das niemand mitnehmen wollte.']},
+        {p: ['Wenn der HERR nicht das Haus baut, so arbeiten umsonst, die daran bauen. Wenn der HERR nicht die Stadt behütet, so wacht der Wächter umsonst.', 'Ich finde in diesem Satz eine große Entlastung. Du warst nie der Grund, warum deine Familie zusammenhält. Du warst nie der Wächter, ohne den alles einstürzt.'], zitat: '„Lass uns langsam gehen. Kapitel für Kapitel. Name für Name.“'},
+      ],
+    },
     bleibt: {
       titel: 'Der Gott, der bleibt', url: 'https://zeitmitgott.com/dergottderbleit/',
       seiten: [

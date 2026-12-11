@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://zeitmitgott.com/familie/">
+<title>Wenn du Gott deine Familie anvertraust · Andachtsbuch · Zeit mit Gott</title>
+<meta name="description" content="Andachten und Gebete für deine Kinder, deine Liebsten und dein Zuhause. Für Mütter, Väter und Großeltern, die für ihre Familie wach liegen. Gedruckt, 286 Seiten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* refined, deeper palette with more contrast steps */
+    --navy: #18294F;
+    --navy-deep: #0E1830;
+    --navy-mid: #243a6b;
+    --gold: #D9A94E;
+    --gold-soft: #EBCB8A;
+    --gold-deep: #A9781F;
+    --gold-glow: rgba(217,169,78,.5);
+    --cream: #FBF8F3;
+    --cream-warm: #F1E8D8;
+    --cream-deep: #E8DBC4;
+    --ink: #262A33;
+    --ink-soft: #4A4D57;
+    --muted: #6E6557;
+    --line: rgba(24,41,79,.12);
+    --paper: #FCF7EC;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: 'Outfit', sans-serif; background: var(--cream); color: var(--ink);
+    line-height: 1.72; font-weight: 300; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  .display { font-family: 'Fraunces', serif; }
+
+  section { padding: clamp(3.5rem, 8vw, 7rem) clamp(1.2rem, 5vw, 3rem); }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  .narrow { max-width: 740px; margin: 0 auto; }
+
+  .eyebrow { font-size: clamp(.7rem,1.6vw,.76rem); letter-spacing: .26em; text-transform: uppercase; font-weight: 500; display: inline-flex; align-items: center; gap: .7rem; margin-bottom: 1.3rem; }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; opacity: .55; }
+  .eyebrow.center { justify-content: center; }
+  .eyebrow.center::after { content: ""; width: 28px; height: 1px; background: currentColor; opacity: .55; }
+  .eyebrow.gold { color: var(--gold-deep); }
+
+  h2.h-display { font-family: 'Fraunces', serif; font-weight: 400; color: var(--navy); font-size: clamp(1.75rem, 4.2vw, 3rem); line-height: 1.13; letter-spacing: -.01em; margin-bottom: 1.4rem; }
+  h2.h-display em { font-style: italic; color: var(--gold-deep); }
+  .lead { font-size: clamp(1.02rem, 1.5vw, 1.2rem); color: var(--muted); }
+
+  /* CTA */
+  .btn { display: inline-block; font-family: 'Outfit',sans-serif; font-size: clamp(.95rem,2vw,1.05rem); font-weight: 600; letter-spacing: .01em; background: linear-gradient(135deg, var(--gold) 0%, var(--gold-deep) 100%); color: #fff; text-decoration: none; padding: clamp(1rem,2.5vw,1.2rem) clamp(1.8rem,4vw,2.8rem); border-radius: 4px; box-shadow: 0 12px 30px rgba(169,120,31,.34); transition: transform .25s ease, box-shadow .25s ease; position: relative; overflow: hidden; }
+  .btn::after { content: ""; position: absolute; top: 0; left: -120%; width: 55%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent); transform: skewX(-20deg); animation: sheen 3.8s ease-in-out infinite; }
+  @keyframes sheen { 0%,62% { left: -120%; } 82%,100% { left: 135%; } }
+  .btn:hover { transform: translateY(-3px); box-shadow: 0 18px 44px rgba(169,120,31,.45); }
+  .btn-sub { display: block; font-size: clamp(.78rem,1.8vw,.84rem); color: var(--muted); margin-top: .9rem; font-weight: 400; letter-spacing: .02em; }
+
+  /* NAV */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1.1rem clamp(1.2rem,5vw,3rem); transition: background .4s, padding .4s, box-shadow .4s; }
+  nav.scrolled { background: rgba(251,248,243,.96); backdrop-filter: blur(12px); box-shadow: 0 1px 0 var(--line); padding: .7rem clamp(1.2rem,5vw,3rem); }
+  .brand { font-family:'Fraunces',serif; font-size: clamp(.95rem,2.5vw,1.05rem); font-weight: 500; letter-spacing: .13em; text-transform: uppercase; color: var(--cream); transition: color .4s; }
+  nav.scrolled .brand { color: var(--navy); }
+  .brand span { color: var(--gold); }
+  .nav-cta { font-size: clamp(.72rem,1.8vw,.8rem); font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--navy); background: var(--gold); text-decoration: none; padding: .6rem 1.2rem; border-radius: 4px; transition: all .3s; white-space: nowrap; }
+  .nav-cta:hover { background: var(--gold-soft); }
+
+  /* HERO */
+  .hero { background: radial-gradient(130% 120% at 72% 18%, var(--navy-mid) 0%, var(--navy) 44%, var(--navy-deep) 100%); color: var(--cream); padding-top: clamp(6.5rem, 13vw, 9rem); position: relative; overflow: hidden; }
+  .hero::before { content:""; position:absolute; inset:0; background: radial-gradient(circle at 50% 100%, rgba(217,169,78,.18), transparent 58%); pointer-events:none; }
+  .hero::after { content:""; position:absolute; top:-30%; right:-10%; width:520px; height:520px; background: radial-gradient(circle, rgba(217,169,78,.12), transparent 70%); pointer-events:none; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem,6vw,5rem); align-items: center; position: relative; z-index: 2; }
+  .hero h1 { font-family:'Fraunces',serif; font-weight: 400; font-size: clamp(2.1rem, 5.2vw, 4rem); line-height: 1.05; letter-spacing: -.015em; margin-bottom: 1.4rem; }
+  .hero h1 em { font-style: italic; color: var(--gold-soft); }
+  .hero-lead { font-size: clamp(1.05rem,1.6vw,1.28rem); color: rgba(251,248,243,.88); margin-bottom: 1.8rem; max-width: 32rem; }
+  .hero-verse { font-family:'Fraunces',serif; font-style: italic; font-size: clamp(.95rem,1.6vw,1.05rem); color: var(--gold-soft); margin-bottom: 2.2rem; padding-left: 1.1rem; border-left: 2px solid var(--gold); }
+  .hero-cover-wrap { display: flex; justify-content: center; position: relative; }
+  .hero-cover-wrap::before { content:""; position:absolute; bottom: -8%; left: 50%; transform: translateX(-50%); width: 70%; height: 36px; background: radial-gradient(ellipse, rgba(217,169,78,.45), transparent 70%); filter: blur(14px); }
+  .hero-cover { width: clamp(240px, 30vw, 380px); border-radius: 5px; box-shadow: -24px 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(217,169,78,.3), 0 0 60px rgba(217,169,78,.15); transform: perspective(1500px) rotateY(-14deg) rotateX(2deg); transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+  .hero-cover:hover { transform: perspective(1500px) rotateY(-6deg) translateY(-8px); }
+
+  /* TRUST */
+  .trust { background: var(--navy-deep); color: var(--gold-soft); text-align: center; padding: 1rem 1.2rem; font-size: clamp(.82rem,1.8vw,.92rem); letter-spacing: .03em; position: relative; z-index: 2; }
+  .trust strong { color: #fff; font-weight: 600; }
+  .stars { color: var(--gold); letter-spacing: .1em; }
+
+  /* PAIN */
+  .pain { background: var(--cream); }
+  .pain-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.1rem; margin-top: 2.6rem; }
+  .pain-item { display: flex; gap: 1rem; padding: 1.4rem 1.5rem; background: #fff; border-radius: 5px; border-left: 3px solid var(--gold); box-shadow: 0 6px 22px rgba(24,41,79,.06); }
+  .pain-item .mark { font-family:'Fraunces',serif; font-weight: 600; color: var(--gold-deep); font-size: 1.6rem; line-height: .8; }
+  .pain-item p { font-size: clamp(.96rem,1.8vw,1.02rem); color: var(--ink-soft); margin: 0; }
+  .pain-bridge { text-align: center; margin-top: 3rem; font-family:'Fraunces',serif; font-style: italic; font-size: clamp(1.2rem,2.8vw,1.7rem); color: var(--navy); line-height: 1.4; }
+  .pain-bridge em { color: var(--gold-deep); font-style: italic; }
+
+  /* SOLUTION */
+  .solution { background: linear-gradient(165deg, var(--navy) 0%, var(--navy-deep) 100%); color: var(--cream); position: relative; overflow: hidden; }
+  .solution::before { content:""; position:absolute; bottom:-20%; left:-10%; width:480px; height:480px; background: radial-gradient(circle, rgba(217,169,78,.1), transparent 70%); pointer-events:none; }
+  .solution h2 { color: #fff; position: relative; }
+  .solution h2 em { color: var(--gold-soft); }
+  .solution .lead { color: rgba(251,248,243,.84); position: relative; }
+  .kintsugi-note { position: relative; margin-top: 2rem; padding: 1.7rem 1.9rem; background: rgba(217,169,78,.1); border: 1px solid rgba(217,169,78,.3); border-radius: 5px; font-size: clamp(.98rem,1.8vw,1.05rem); color: rgba(251,248,243,.92); }
+  .kintsugi-note strong { color: var(--gold-soft); font-weight: 600; }
+
+  /* OPEN BOOK */
+  .excerpt { background: var(--cream-warm); }
+  .book-open { max-width: 880px; margin: 2.6rem auto 0; display: grid; grid-template-columns: 1fr 1fr; background: var(--paper); border-radius: 6px; box-shadow: 0 30px 70px rgba(24,41,79,.22), inset 0 0 0 1px rgba(169,120,31,.15); position: relative; overflow: hidden; }
+  .book-open::before { content:""; position:absolute; top:0; bottom:0; left:50%; width:36px; transform: translateX(-50%); background: linear-gradient(90deg, transparent, rgba(24,41,79,.14) 45%, rgba(24,41,79,.18) 50%, rgba(24,41,79,.14) 55%, transparent); pointer-events:none; z-index: 2; }
+  .book-page { padding: clamp(1.8rem,4vw,3rem) clamp(1.6rem,3.5vw,2.6rem); }
+  .book-page.left { box-shadow: inset -10px 0 24px -16px rgba(24,41,79,.25); }
+  .book-page.right { box-shadow: inset 10px 0 24px -16px rgba(24,41,79,.25); }
+  .book-ch { font-size: .68rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold-deep); margin-bottom: 1rem; }
+  .book-h { font-family:'Fraunces',serif; font-weight: 500; color: var(--navy); font-size: clamp(1.15rem,2.4vw,1.45rem); line-height: 1.25; margin-bottom: 1.1rem; }
+  .book-text { font-family:'Fraunces',serif; font-weight: 300; font-size: clamp(.92rem,1.7vw,1rem); line-height: 1.85; color: #3a3528; text-align: justify; hyphens: auto; }
+  .book-text + .book-text { margin-top: .9rem; }
+  .book-drop::first-letter { font-size: 3.1em; float: left; line-height: .82; padding: .05em .12em 0 0; font-weight: 500; color: var(--gold-deep); font-family:'Fraunces',serif; }
+  .book-pgno { text-align: center; font-size: .72rem; color: var(--muted); margin-top: 1.6rem; font-family:'Fraunces',serif; font-style: italic; }
+  .excerpt-cap { text-align: center; margin-top: 1.6rem; font-size: .92rem; color: var(--muted); font-style: italic; }
+
+  /* FOR WHOM */
+  .whom { background: var(--cream); }
+  .whom-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.2rem; margin-top: 2.6rem; }
+  .whom-card { background: #fff; padding: 2rem 1.7rem; border-radius: 5px; border-top: 3px solid var(--gold); box-shadow: 0 8px 26px rgba(24,41,79,.07); transition: transform .3s, box-shadow .3s; }
+  .whom-card:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(24,41,79,.12); }
+  .whom-card .ic { font-size: 1.7rem; margin-bottom: .8rem; }
+  .whom-card h3 { font-family:'Fraunces',serif; font-weight: 500; color: var(--navy); font-size: 1.16rem; margin-bottom: .55rem; }
+  .whom-card p { font-size: .96rem; color: var(--muted); margin: 0; }
+
+  /* INSIDE */
+  .inside { background: var(--cream-warm); }
+  .inside-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: clamp(2rem,5vw,4rem); align-items: center; margin-top: 1rem; }
+  .steps { list-style: none; }
+  .steps li { display: flex; gap: 1.3rem; padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+  .steps li:last-child { border-bottom: none; }
+  .steps .n { font-family:'Fraunces',serif; font-style: italic; color: var(--gold-deep); font-size: 1.4rem; min-width: 1.8rem; }
+  .steps strong { display:block; font-family:'Fraunces',serif; font-weight: 500; color: var(--navy); font-size: 1.08rem; }
+  .steps span.d { font-size: .95rem; color: var(--muted); }
+  .inside-cover { display:flex; justify-content:center; }
+  .inside-cover img { width: clamp(210px,26vw,300px); border-radius: 5px; box-shadow: 0 24px 60px rgba(24,41,79,.3); }
+  .inside-meta { margin-top: 1.6rem; font-size: .92rem; color: var(--muted); text-align: center; }
+  .inside-meta strong { color: var(--navy); font-weight: 600; }
+
+  /* TESTIMONIALS */
+  .testi { background: linear-gradient(170deg, var(--navy-deep) 0%, var(--navy) 100%); color: var(--cream); }
+  .testi h2 { color: #fff; }
+  .testi h2 em { color: var(--gold-soft); }
+  .testi .lead { color: rgba(251,248,243,.8); }
+  .testi-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin-top: 2.8rem; align-items: start; }
+  .shot { background: #fff; border-radius: 8px; padding: .7rem; box-shadow: 0 16px 40px rgba(0,0,0,.35); }
+  .shot img { border-radius: 4px; width: 100%; }
+  .shot.big { grid-row: span 2; }
+  .shot-amazon { display:flex; align-items:center; gap:.5rem; padding:.5rem .4rem 0; font-size:.74rem; color:#888; }
+  .shot-amazon b { color:#E8912D; }
+  .testi-extra { display: grid; grid-template-columns: repeat(2,1fr); gap: 1.4rem; margin-top: 1.4rem; }
+  .t-card { background: rgba(255,255,255,.05); border: 1px solid rgba(217,169,78,.2); border-radius: 6px; padding: 1.6rem 1.7rem; }
+  .t-card.featured { grid-column: 1 / -1; background: rgba(217,169,78,.07); border-color: rgba(217,169,78,.32); }
+  .t-stars { color: var(--gold); letter-spacing: .12em; font-size: .92rem; margin-bottom: .6rem; }
+  .t-title { font-family:'Fraunces',serif; font-weight: 500; color: var(--gold-soft); font-size: 1.06rem; margin-bottom: .55rem; }
+  .t-body { font-size: .97rem; color: rgba(251,248,243,.85); margin-bottom: .9rem; font-style: italic; }
+  .t-meta { display:flex; align-items:center; gap:.6rem; }
+  .t-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg,var(--gold),var(--gold-deep)); display:flex; align-items:center; justify-content:center; font-weight:600; color:#fff; font-size:.9rem; }
+  .t-name { font-size: .88rem; font-weight: 500; color: #fff; }
+  .t-verified { font-size: .74rem; color: var(--gold-soft); }
+
+  /* OFFER */
+  .offer { background: var(--cream); text-align: center; }
+  .offer-card { background: #fff; max-width: 540px; margin: 2.4rem auto 0; border-radius: 10px; padding: clamp(2rem,5vw,3rem) clamp(1.5rem,4vw,2.6rem); box-shadow: 0 24px 64px rgba(24,41,79,.14); border: 1px solid var(--line); position: relative; }
+  .offer-badge { position: absolute; top: -14px; left: 50%; transform: translateX(-50%); background: var(--navy); color: var(--gold-soft); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; padding: .5rem 1.3rem; border-radius: 20px; white-space: nowrap; }
+  .offer-card h3 { font-family:'Fraunces',serif; font-weight: 500; color: var(--navy); font-size: clamp(1.2rem,3vw,1.42rem); line-height: 1.25; margin: .7rem 0 1.4rem; }
+  .offer-includes { list-style: none; text-align: left; max-width: 380px; margin: 0 auto 1.7rem; }
+  .offer-includes li { padding: .55rem 0 .55rem 1.9rem; position: relative; font-size: clamp(.94rem,1.8vw,.99rem); color: var(--ink); border-bottom: 1px solid var(--line); }
+  .offer-includes li:last-child { border-bottom: none; }
+  .offer-includes li::before { content: "✦"; position: absolute; left: 0; color: var(--gold-deep); }
+  .price-old { display: inline-block; font-family:'Outfit',sans-serif; font-size: clamp(1.05rem,2.6vw,1.35rem); color: var(--gold-deep); font-weight: 700; letter-spacing: .02em; background: rgba(217,169,78,.13); border: 1px solid rgba(169,120,31,.22); border-radius: 999px; padding: .32rem .85rem; margin-bottom: .55rem; }
+  .price-old .strike { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--gold-deep); }
+  .price-now { font-family:'Fraunces',serif; font-size: clamp(2.1rem,6vw,2.9rem); color: var(--navy); font-weight: 500; line-height: 1; margin: .3rem 0 1.6rem; }
+  .price-now small { font-size: 1rem; color: var(--muted); font-family:'Outfit',sans-serif; font-weight: 300; }
+
+  /* GUARANTEE */
+  .guarantee { background: var(--cream-warm); }
+  .guar-box { display:flex; gap: 1.6rem; align-items: center; max-width: 700px; margin: 0 auto; background: #fff; border-radius: 8px; padding: clamp(1.6rem,4vw,2.2rem); border: 1px dashed var(--gold); }
+  .guar-seal { min-width: 70px; height: 70px; border-radius: 50%; border: 2px solid var(--gold); display:flex; align-items:center; justify-content:center; color: var(--gold-deep); font-size: 1.8rem; }
+  .guar-box h3 { font-family:'Fraunces',serif; font-weight:500; color: var(--navy); font-size: 1.2rem; margin-bottom: .35rem; }
+  .guar-box p { font-size: .95rem; color: var(--muted); margin: 0; }
+
+  /* FAQ */
+  .faq { background: var(--cream); }
+  .faq-list { max-width: 740px; margin: 2.2rem auto 0; }
+  .faq-item { border-bottom: 1px solid var(--line); }
+  .faq-q { width: 100%; text-align: left; background: none; border: none; cursor: pointer; padding: 1.35rem 2.5rem 1.35rem 0; font-family:'Outfit',sans-serif; font-size: clamp(1rem,2vw,1.08rem); font-weight: 500; color: var(--navy); position: relative; }
+  .faq-q::after { content: "+"; position: absolute; right: .2rem; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--gold-deep); transition: transform .3s; }
+  .faq-item.open .faq-q::after { transform: translateY(-50%) rotate(45deg); }
+  .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .faq-a p { padding: 0 0 1.35rem; font-size: .97rem; color: var(--muted); margin: 0; }
+
+  /* FINAL */
+  .final { background: radial-gradient(130% 120% at 50% 0%, var(--navy-mid) 0%, var(--navy) 50%, var(--navy-deep) 100%); color: var(--cream); text-align: center; position: relative; overflow: hidden; }
+  .final::before { content:""; position:absolute; bottom:0; left:50%; transform:translateX(-50%); width:60%; height:50%; background: radial-gradient(ellipse at bottom, rgba(217,169,78,.16), transparent 70%); pointer-events:none; }
+  .final h2 { color: #fff; max-width: 17ch; margin-left:auto; margin-right:auto; position: relative; }
+  .final h2 em { color: var(--gold-soft); }
+  .final .lead { color: rgba(251,248,243,.85); max-width: 42ch; margin: 0 auto 2.2rem; position: relative; }
+  .final .btn { position: relative; }
+
+  /* FOOTER */
+  footer { background: var(--navy-deep); color: rgba(251,248,243,.55); padding: 2.4rem 1.2rem; text-align: center; font-size: .84rem; }
+  footer .brand { display:block; margin-bottom: .6rem; color: var(--cream); }
+  footer a { color: var(--gold-soft); text-decoration: none; }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 2.4rem; }
+    .hero-lead, .hero-verse { margin-left: auto; margin-right: auto; }
+    .hero-verse { display: inline-block; text-align: left; }
+    .hero-cover-wrap { order: -1; }
+    .inside-grid { grid-template-columns: 1fr; }
+    .inside-cover { order: -1; margin-bottom: .5rem; }
+    .testi-shots { grid-template-columns: 1fr; }
+    .shot.big { grid-row: auto; }
+  }
+  @media (max-width: 720px) {
+    .pain-grid { grid-template-columns: 1fr; }
+    .whom-grid { grid-template-columns: 1fr; }
+    .testi-extra { grid-template-columns: 1fr; }
+    /* open book stacks into single column on phones */
+    .book-open { grid-template-columns: 1fr; }
+    .book-open::before { display: none; }
+    .book-page.left { box-shadow: none; border-bottom: 1px solid rgba(169,120,31,.18); }
+    .book-page.right { box-shadow: none; }
+    .guar-box { flex-direction: column; text-align: center; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto !important; }
+    .reveal { opacity:1; transform:none; transition:none; }
+    .btn::after { animation: none; }
+    .hero-cover { transform: none; }
+  }
+</style>
+<meta property="og:image" content="https://zeitmitgott.com/img/cover-familie.jpg">
+<style>.hero-cover{border-radius:6px;height:auto}.inside-cover img{height:auto}.stimme .t-avatar{font-family:Fraunces,serif}</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="brand"><a href="/" style="color:inherit;text-decoration:none">Zeit mit <span>Gott</span></a></div>
+  <a href="https://www.amazon.de/s?k=9798151118132" class="nav-cta" target="_blank" rel="noopener noreferrer">Buch ansehen</a>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold-soft)">Neu · Andachtsbuch · Reihe Zeit mit Gott</span>
+      <h1>Wenn du Gott<br><em>deine Familie anvertraust</em></h1>
+      <p class="hero-lead">Andachten und Gebete für deine Kinder, deine Liebsten und dein Zuhause. Für Mütter, Väter und Großeltern, die für ihre Familie wach liegen.</p>
+      <div class="hero-verse">„Siehe, der Hüter Israels schläft noch schlummert nicht.“<br>— Psalm 121,4</div>
+      <div>
+        <a href="#angebot" class="btn">Mein Exemplar ansehen</a>
+        <span class="btn-sub">Gedrucktes Taschenbuch · 286 Seiten · Bestellung über Amazon</span>
+      </div>
+    </div>
+    <div class="hero-cover-wrap">
+      <img class="hero-cover" src="/img/cover-familie.jpg" width="440" height="660" alt="Buchcover: Wenn du Gott deine Familie anvertraust">
+    </div>
+  </div>
+</header>
+
+<div class="trust"><strong>40 Kapitel · 6 Stimmen aus der Bibel · 24 kurze Andachten</strong> · Bibelworte nach der Lutherbibel 2017</div>
+
+<section class="pain">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow gold center">Vielleicht kennst du das</span>
+      <h2 class="h-display">Du liebst deine Familie — und liegst manchmal <em>ihretwegen wach</em>.</h2>
+      <p class="lead">Es gibt Gedanken, die dich durch den Tag begleiten und abends nicht loslassen. Wenn du dich in einem dieser Sätze wiederfindest, ist dieses Buch für dich geschrieben.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>Dein Kind ist längst erwachsen, aber deine Sorge ist nicht mit ihm ausgezogen.</p></div>
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>Du wartest auf eine Nachricht und fragst dich, wie es deinem Kind wirklich geht.</p></div>
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>Ein Mensch, den du liebst, wohnt weit weg, und du kannst nicht einfach bei ihm sein.</p></div>
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>Dein Kind teilt den Glauben nicht mehr, den du ihm mitgeben wolltest.</p></div>
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>In deiner Familie stehen verletzende Worte oder langes Schweigen zwischen euch.</p></div>
+      <div class="pain-item reveal"><span class="mark">&rdquo;</span><p>Du betest für deine Liebsten, aber manchmal fehlen dir die Worte und die Kraft.</p></div>
+    </div>
+    <p class="pain-bridge reveal">Was, wenn du die Menschen, die du liebst,<br><em>nicht allein durch die Nacht tragen musst?</em></p>
+  </div>
+</section>
+
+<section class="solution">
+  <div class="narrow">
+    <span class="eyebrow center" style="color:var(--gold-soft)">Die Idee hinter dem Buch</span>
+    <h2 class="h-display" style="text-align:center;">Deine Liebsten in <em>Gottes Hände</em> legen.</h2>
+    <p class="lead" style="text-align:center;">Dieses Buch redet dir deine Sorge nicht aus. Es begleitet dich auf einem Weg von der Sorge über das Anvertrauen und die Fürbitte bis zu deinem Zuhause, mit einem Bibelwort, einer Betrachtung und einem Gebet in jedem Kapitel.</p>
+    <div class="kintsugi-note reveal"><strong>Psalm 127 beginnt mit dem Haus:</strong> „Wenn der HERR nicht das Haus baut, so arbeiten umsonst, die daran bauen.“ Das heißt nicht, dass dein Wachen und Sorgen falsch war. Es heißt, dass du nie der Wächter warst, ohne den alles einstürzt. Das Haus hat ein anderer getragen, und er hat nicht aufgehört. Darum lädt dich dieses Buch ein, deine Liebsten Gott anzuvertrauen: nicht einmal, sondern immer wieder, Name für Name.</div>
+  </div>
+</section>
+
+<section class="excerpt">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow gold center">Ein Blick ins Buch</span>
+      <h2 class="h-display">Lies die ersten <em>Zeilen</em> des Vorworts.</h2>
+    </div>
+    <div class="book-open reveal">
+      <div class="book-page left">
+        <div class="book-ch">Vorwort</div>
+        <h3 class="book-h">Bevor du beginnst</h3>
+        <p class="book-text book-drop">Es gibt ein Licht, das in vielen Häusern nachts brennt, obwohl niemand mehr liest.</p>
+        <p class="book-text">Es ist das Licht einer Mutter, die nicht einschlafen kann. Einer Großmutter, die auf dem Handy nachsieht, ob die Nachricht angekommen ist. Eines Vaters, der im Dunkeln liegt und rechnet, wie lange die Fahrt bei diesem Wetter dauert. Das Licht brennt nicht, weil jemand etwas tun könnte. Es brennt, weil jemand liebt und nichts tun kann.</p>
+        <p class="book-text">Vielleicht kennst du dieses Licht. Vielleicht brennt es bei dir seit Jahren.</p>
+        <div class="book-pgno">&mdash; 9 &mdash;</div>
+      </div>
+      <div class="book-page right">
+        <p class="book-text">Vielleicht sind deine Kinder längst erwachsen, und du sorgst dich trotzdem, als wären sie sieben. Vielleicht wohnt eines weit weg und ruft selten an. Vielleicht hat eines den Glauben verlassen, den du ihm mitgeben wolltest.</p>
+        <p class="book-text">Ich schreibe es nicht, um dir zu sagen, dass alles gut wird. Das weiß ich nicht, und wer es dir verspricht, kennt deine Familie nicht. Ich schreibe es auch nicht, um dir das Sorgen auszureden. Sorge ist oft nichts anderes als Liebe, die keinen Ausweg findet.</p>
+        <p class="book-text" style="color:var(--gold-deep);font-style:italic;">„Dieses Buch ist für Menschen, die für ihre Familie wach liegen.“</p>
+        <div class="book-pgno">&mdash; 10 &mdash;</div>
+      </div>
+    </div>
+    <p class="excerpt-cap">Aus dem Vorwort von &bdquo;Wenn du Gott deine Familie anvertraust&ldquo;</p>
+  </div>
+</section>
+
+<section class="whom">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow gold center">F&uuml;r wen dieses Buch ist</span>
+      <h2 class="h-display">Für alle, die ihre Familie <em>im Herzen</em> tragen.</h2>
+    </div>
+    <div class="whom-grid">
+      <div class="whom-card reveal"><div class="ic">💖</div><h3>Für Mütter und Väter</h3><p>Wenn deine Kinder eigene Wege gehen und du sie mit Liebe und Gebet begleiten möchtest.</p></div>
+      <div class="whom-card reveal"><div class="ic">🙏</div><h3>Für Großmütter und Großväter</h3><p>Wenn du für deine Kinder und Enkel betest, auch für die, die du selten siehst.</p></div>
+      <div class="whom-card reveal"><div class="ic">🏡</div><h3>Für alle, die für ihre Liebsten beten</h3><p>Wenn du Worte für deine Sorgen suchst und einen stillen Moment mit Gott.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inside">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow gold center">Was dich im Buch erwartet</span>
+      <h2 class="h-display">40 Kapitel in vier <em>Etappen</em>.</h2>
+    </div>
+    <div class="inside-grid">
+      <ul class="steps">
+        <li class="reveal"><span class="n">I</span><span><strong>Die Sorge</strong><span class="d">Den Gedanken begegnen, die dich nachts wach halten, auch wenn deine Kinder längst erwachsen sind.</span></span></li>
+        <li class="reveal"><span class="n">II</span><span><strong>Das Anvertrauen</strong><span class="d">Loslassen, ohne aufzugeben, und deine Liebsten immer wieder in Gottes Hände legen.</span></span></li>
+        <li class="reveal"><span class="n">III</span><span><strong>Die Fürbitte</strong><span class="d">Für Kinder, Enkel und alle beten, die du im Herzen trägst, auch wenn dir die Worte fehlen.</span></span></li>
+        <li class="reveal"><span class="n">IV</span><span><strong>Das Haus</strong><span class="d">Segen, Vergebung und die kleinen Schritte auf dem Weg zur Versöhnung.</span></span></li>
+        <li class="reveal"><span class="n">+</span><span><strong>Die Namen am Tisch</strong><span class="d">24 kurze Andachten: zwölf für Menschen in deiner Familie und zwölf für besondere Tage wie Geburtstag, Taufe, Hochzeit und Heiligabend.</span></span></li>
+      </ul>
+      <div>
+        <div class="inside-cover reveal"><img src="/img/cover-familie.jpg" width="440" height="660" alt="Wenn du Gott deine Familie anvertraust" loading="lazy"></div>
+        <p class="inside-meta reveal">Jedes Kapitel mit einem <strong>Bibelwort</strong>, einer <strong>einfühlsamen Betrachtung</strong> und einem <strong>kurzen Gebet</strong>. Dazu Eröffnungs- und Schlussgebet, ein Brief an dich und ein Segen für jeden Abend.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testi">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow center" style="color:var(--gold-soft)">Sechs Stimmen aus der Bibel</span>
+      <h2 class="h-display">Du bist mit deiner Sorge <em>nicht die Erste</em>.</h2>
+      <p class="lead">Zwischen den Kapiteln begegnest du Müttern, Vätern und einer Großmutter aus der Bibel. Keiner von ihnen hatte alles im Griff.</p>
+    </div>
+    <div class="testi-extra">
+      <div class="t-card stimme reveal"><div class="t-title">Die Mutter, die den Korb ins Wasser setzte</div><p class="t-body">Sie konnte ihr Kind nicht länger verstecken. Also setzte sie es in einem Korb aufs Wasser.</p><div class="t-meta"><div class="t-avatar">J</div><div><div class="t-name">Jochebed</div><div class="t-verified">Erste Stimme · 2. Mose 2</div></div></div></div>
+      <div class="t-card stimme reveal"><div class="t-title">Die Mutter, die ihr Kind Gott anvertraute</div><p class="t-body">Sie hatte jahrelang um dieses Kind gebetet. Dann gab sie es in Gottes Hände.</p><div class="t-meta"><div class="t-avatar">H</div><div><div class="t-name">Hanna</div><div class="t-verified">Zweite Stimme · 1. Samuel 1</div></div></div></div>
+      <div class="t-card stimme reveal"><div class="t-title">Der Vater, der früh aufstand</div><p class="t-body">Bevor der Tag begann, brachte er seine Kinder vor Gott, einen nach dem anderen.</p><div class="t-meta"><div class="t-avatar">H</div><div><div class="t-name">Hiob</div><div class="t-verified">Dritte Stimme · Hiob 1</div></div></div></div>
+      <div class="t-card stimme reveal"><div class="t-title">Die Mutter, die sich nicht abweisen ließ</div><p class="t-body">Für ihre Tochter bat sie weiter, auch als alle sie wegschicken wollten.</p><div class="t-meta"><div class="t-avatar">K</div><div><div class="t-name">Die Kanaanäerin</div><div class="t-verified">Vierte Stimme · Matthäus 15</div></div></div></div>
+      <div class="t-card stimme reveal"><div class="t-title">Der Mann, der Ausschau hielt</div><p class="t-body">Er sah seinen Sohn schon, als der noch weit weg war.</p><div class="t-meta"><div class="t-avatar">V</div><div><div class="t-name">Der Vater</div><div class="t-verified">Fünfte Stimme · Lukas 15</div></div></div></div>
+      <div class="t-card stimme reveal"><div class="t-title">Der Glaube, der weitergegeben wurde</div><p class="t-body">Eine Großmutter und eine Mutter, deren Glaube im Enkel weiterlebte.</p><div class="t-meta"><div class="t-avatar">L</div><div><div class="t-name">Lois und Eunike</div><div class="t-verified">Sechste Stimme · 2. Timotheus 1</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="angebot">
+  <div class="wrap">
+    <div class="narrow">
+      <span class="eyebrow gold center">Dein n&auml;chster Schritt</span>
+      <h2 class="h-display">Ein stiller Moment für dich und <em>deine Familie</em>.</h2>
+      <p class="lead">Nimm dir Zeit für das, was dein Herz bewegt, und bring die Namen deiner Liebsten im Gebet vor Gott.</p>
+    </div>
+    <div class="offer-card reveal">
+      <div class="offer-badge">Gedruckte Ausgabe</div>
+      <h3>Wenn du Gott deine Familie anvertraust</h3>
+      <ul class="offer-includes"><li>40 Kapitel in vier Teilen: von der Sorge bis zum Haus</li><li>Sechs Stimmen aus der Bibel</li><li>24 kurze Andachten für Menschen in der Familie und besondere Tage</li><li>Eröffnungs- und Schlussgebet, ein Brief und ein Abendsegen</li><li>286 Seiten · Bibelworte nach der Lutherbibel 2017</li></ul>
+      <div class="price-now">19,90&nbsp;&euro; <small>Taschenbuch bei Amazon.de</small></div>
+      <a href="https://www.amazon.de/s?k=9798151118132" class="btn" id="buy-main" target="_blank" rel="noopener noreferrer">Bei Amazon bestellen</a>
+      <span class="btn-sub">Lieferzeit und Versand siehst du direkt bei Amazon</span>
+    </div>
+  </div>
+</section>
+
+<section class="guarantee">
+  <div class="wrap">
+    <div class="guar-box reveal">
+      <div class="guar-seal">&#10003;</div>
+      <div><h3>Sicher über Amazon bestellen</h3><p>Bestellung, Bezahlung und Lieferung laufen über Amazon.de, mit dem gewohnten Käuferschutz und Rückgaberecht.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center;">
+      <span class="eyebrow gold center">H&auml;ufige Fragen</span>
+      <h2 class="h-display">Noch <em>Fragen</em>?</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Für wen ist dieses Buch geeignet?</button><div class="faq-a"><p>Für Mütter, Väter, Großeltern und alle, die ihre Familie und ihre Liebsten im Gebet begleiten möchten. Es setzt kein theologisches Vorwissen voraus.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Wie ist das Buch aufgebaut?</button><div class="faq-a"><p>Es enthält 40 Kapitel in vier Teilen, sechs biblische Stimmen und 24 kurze Andachten. Dazu kommen ein Eröffnungs- und ein Schlussgebet, ein Brief und ein Abendsegen.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Muss ich jeden Tag lesen?</button><div class="faq-a"><p>Nein. Lies in deinem eigenen Tempo und schlag das Buch dort auf, wo dein Herz heute steht. Ein Kapitel am Tag genügt, an manchen Tagen ein einziger Satz.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Ist das Buch auch für Eltern erwachsener Kinder?</button><div class="faq-a"><p>Ja, gerade für sie. Es spricht von Kindern, die ausgezogen sind, weit weg wohnen oder andere Wege gehen, als ihre Eltern gehofft haben.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Was, wenn mein Kind den Glauben nicht mehr teilt?</button><div class="faq-a"><p>Auch diese Sorge hat im Buch Platz. Es lädt dich ein, für dein Kind zu beten und es Gott anzuvertrauen. Wie sich sein Glaubensweg entwickelt, kann niemand versprechen.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Muss ich einer bestimmten Konfession angehören?</button><div class="faq-a"><p>Nein. Das Buch richtet sich an alle, die ihre Familie Gott anvertrauen möchten, ob katholisch oder evangelisch. Die Bibelworte stammen aus der Lutherbibel 2017.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Eignet sich das Buch als Weihnachtsgeschenk?</button><div class="faq-a"><p>Ja. Es ist ein persönliches Geschenk für Mütter, Väter und Großeltern, die für ihre Familie beten. Die Lieferzeit zeigt dir Amazon bei der Bestellung an.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Wie läuft die Bestellung ab?</button><div class="faq-a"><p>Über den Button gelangst du zu Amazon.de. Dort findest du alle Angaben zu Bezahlung, Versand, Lieferzeit und Rückgabe.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Gibt es das Buch auch als E-Book?</button><div class="faq-a"><p>Nein. Es ist als gedrucktes Taschenbuch erhältlich, zum Anstreichen und mit Platz für die Namen deiner Liebsten.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="narrow">
+    <span class="eyebrow center" style="color:var(--gold-soft)">Der erste Schritt</span>
+    <h2 class="h-display">Du musst sie nicht allein <em>durch die Nacht tragen</em>.</h2>
+    <p class="lead">Du musst nicht ruhig sein, um anzufangen. Du musst nur einen Namen mitbringen.</p>
+    <a href="https://www.amazon.de/s?k=9798151118132" class="btn" id="buy-final" target="_blank" rel="noopener noreferrer">Mein Exemplar bestellen</a>
+    <span class="btn-sub" style="color:rgba(251,248,243,.6)">Gedrucktes Taschenbuch · Bestellung und Lieferung über Amazon</span>
+  </div>
+</section>
+
+<footer>
+  <span class="brand">Zeit mit <span style="color:var(--gold)">Gott</span></span>
+  &copy; 2026 Zeit mit Gott &middot; Wenn du Gott deine Familie anvertraust<br>
+  <a href="/">Startseite</a> &middot; <a href="mailto:hallo@zeitmitgott.com">hallo@zeitmitgott.com</a> &middot; <a href="https://zeitmitgott.com/datenschutz/">Datenschutz</a>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const onScroll = () => { nav.classList.toggle('scrolled', window.scrollY > 50); };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const io = new IntersectionObserver((es) => {
+    es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); const a = item.querySelector('.faq-a'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+</script>
+<script src="/assets/zmg-track.js" defer></script>
+</body>
+</html>
