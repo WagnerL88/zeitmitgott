@@ -190,6 +190,15 @@ footer .bot{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-t
 .neu-cover img{border-radius:6px;max-width:300px;box-shadow:0 30px 60px rgba(0,0,0,.55),0 0 80px rgba(226,179,87,.25)}
 .slot.big{width:clamp(210px,19vw,260px)}.slot.big .cover{margin-top:0}
 @media (max-width:980px){.slot.big{width:200px}}
+/* botão longe da capa que sobe e cresce ao ser escolhida; celular com livros menores e espaço para o livro subir */
+.slot.on .want{margin-top:30px}.slot.big.on .want{margin-top:42px}
+@media (max-width:640px){
+ .stage{padding:56px calc(50vw - 66px) 18px}
+ .slot{width:132px}.slot.big{width:178px}
+ .shelf.picked .slot.on .cover{transform:translateY(-14px) scale(1.06)}
+ .slot.on .want{margin-top:24px}.slot.big.on .want{margin-top:30px}
+ .want{font-size:14px;padding:11px 14px}
+}
 </style>
 </head>
 <body>
