@@ -5,7 +5,7 @@
 // 3) envio de formulário e clique para Amazon/PayPal viram evento anônimo no D1 do zmg-links.
 (function () {
   var ENDPOINT = { 'ueberhoerte-stimmen': '/stimmen/_e', 'glosy-niewysluchane': '/glosy/_e' };
-  // ASIN -> URL completa com a tag do Attribution do canal. Vazio = fica o link original (compra não se separa).
+  // ASIN -> URL completa com a tag do Attribution do canal. Sem tag: link limpo, para a compra não cair na tag dos anúncios do Meta.
   var TAGS = { 'ueberhoerte-stimmen': {}, 'glosy-niewysluchane': {} };
   var q = new URLSearchParams(location.search), m = q.get('utm_medium');
   if (q.get('utm_source') !== 'youtube' || !ENDPOINT[m]) return;
@@ -20,7 +20,7 @@
       a.href = u.toString();
     } else {
       var d = a.href.match(/amazon\.[a-z.]+\/dp\/([A-Z0-9]{10})/);
-      if (d && tags[d[1]]) a.href = tags[d[1]];
+      if (d) a.href = tags[d[1]] || a.href.split('?')[0];
     }
   });
 
