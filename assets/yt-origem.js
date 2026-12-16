@@ -9,14 +9,15 @@
   var TAGS = { 'ueberhoerte-stimmen': {}, 'glosy-niewysluchane': {} };
   var q = new URLSearchParams(location.search), m = q.get('utm_medium');
   if (q.get('utm_source') !== 'youtube' || !ENDPOINT[m]) return;
-  var c = q.get('utm_campaign') || 'geral', p = q.get('utm_content') || '', tags = TAGS[m];
+  var c = q.get('utm_campaign') || 'geral', l = q.get('utm_content') || '', p = q.get('utm_term') || '', tags = TAGS[m];
 
   document.querySelectorAll('a[href]').forEach(function (a) {
     if (a.hostname === location.hostname) {
       if (a.pathname === location.pathname && a.hash) return; // âncora na própria página
       var u = new URL(a.href);
       u.searchParams.set('utm_source', 'youtube'); u.searchParams.set('utm_medium', m); u.searchParams.set('utm_campaign', c);
-      if (p) u.searchParams.set('utm_content', p);
+      if (l) u.searchParams.set('utm_content', l);
+      if (p) u.searchParams.set('utm_term', p);
       a.href = u.toString();
     } else {
       var d = a.href.match(/amazon\.[a-z.]+\/dp\/([A-Z0-9]{10})/);
@@ -25,7 +26,7 @@
   });
 
   function avisa(t, d) {
-    try { navigator.sendBeacon(ENDPOINT[m], JSON.stringify({ t: t, m: m, c: c, p: p, d: d })); } catch (e) {}
+    try { navigator.sendBeacon(ENDPOINT[m], JSON.stringify({ t: t, m: m, c: c, l: l, p: p, d: d })); } catch (e) {}
   }
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest && ev.target.closest('a[href]');
