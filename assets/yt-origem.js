@@ -6,7 +6,16 @@
 (function () {
   var ENDPOINT = { 'ueberhoerte-stimmen': '/stimmen/_e', 'glosy-niewysluchane': '/glosy/_e' };
   // ASIN -> URL completa com a tag do Attribution do canal. Sem tag: link limpo, para a compra não cair na tag dos anúncios do Meta.
-  var TAGS = { 'ueberhoerte-stimmen': {}, 'glosy-niewysluchane': {} };
+  // Campanha Attribution YT-UEBERHOERTE-STIMMEN (ID 582866596108502164, criada em 16/12/2026), publisher Youtube, canal Video.
+  var TAGS = {
+    'ueberhoerte-stimmen': {
+      'B0G6PZJS23': 'https://www.amazon.de/dp/B0G6PZJS23?maas=maas_adg_EA01BAA3BB27B6BB91C9041CBC446321_afap_abs&ref_=aa_maas&tag=maas', // YT-STIMMEN-FESTUNG
+      'B0GLHKXCB4': 'https://www.amazon.de/dp/B0GLHKXCB4?maas=maas_adg_09CA862571A6EC1FA5221FA88046E1AB_afap_abs&ref_=aa_maas&tag=maas', // YT-STIMMEN-WENN
+      'B0H36L9NWG': 'https://www.amazon.de/dp/B0H36L9NWG?maas=maas_adg_108CF99E4ED36969A26D6EA6A371D43D_afap_abs&ref_=aa_maas&tag=maas', // YT-STIMMEN-RUHE
+      'B0HJH8CB3Q': 'https://www.amazon.de/dp/B0HJH8CB3Q?maas=maas_adg_27382DBDBF2F99909E83B0A770A09CB1_afap_abs&ref_=aa_maas&tag=maas', // YT-STIMMEN-BLEIBT
+    },
+    'glosy-niewysluchane': {}, // o Attribution não atende a Amazon.pl (só DE, CA, ES, US, FR, IT, UK)
+  };
   var q = new URLSearchParams(location.search), m = q.get('utm_medium');
   if (q.get('utm_source') !== 'youtube' || !ENDPOINT[m]) return;
   var c = q.get('utm_campaign') || 'geral', l = q.get('utm_content') || '', p = q.get('utm_term') || '', tags = TAGS[m];
